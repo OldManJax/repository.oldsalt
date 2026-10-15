@@ -89,135 +89,6 @@
 </extension>
 </addon>
 
-<addon id="plugin.video.watchnixtoons2" name="WatchNixtoons2" version="0.14.23" provider-name="WNT2">
-    <requires>
-        <import addon="script.module.requests"/>
-        <import addon="script.module.six"/>
-        <import addon="inputstream.adaptive"/>
-    </requires>
-    <extension point="xbmc.python.pluginsource" library="default.py">
-        <provides>video</provides>
-    </extension>
-    <extension point="xbmc.addon.metadata">
-        <summary lang="en">WatchNixtoons2</summary>
-        <description lang="en">
-Watch cartoons and anime from [COLOR orange][B]www.wcostream.tv[/B][/COLOR].
-
-Support the WatchCartoonOnline website with a PayPal donation to:
-[COLOR khaki][B]wcohelp@yandex.com[/B][/COLOR]
-
-Add-on originally by doko.
-Random updates by lolage.
-        </description>
-        <disclaimer lang="en">The authors of this addon do not host any of the content found or have any affiliation with the content providers. This add-on only scrapes web pages.</disclaimer>
-        <language>en</language>
-        <platform lang="en">all</platform>
-        <news>[COLOR orange][B]WatchNixtoons2[/B][/COLOR] - Cartoons &amp; Anime
-[B]0.14.23:[/B]
-- Fix Premium Detection
-
-[B]0.14.22:[/B]
-- Fix Search
-- Rework of Search Menu
-- Enable Thumbnails for Genre Results
-- Enable Thumbnails and Fanart for Movie Search
-- Update Thumbnail Hashes
-- Update User Agent
-
-[B]0.14.21:[/B]
-- Fix Latest Movies Section
-- Update Thumbnail Hashes
-
-[B]0.14.20:[/B]
-- Change to new thumbnail domain
-
-[B]0.14.19:[/B]
-- Remove m3u8 resolving
-- Change how delay on requests work to make feel more responsive
-- Update Thumbnail Hashes
-- Update User Agent</news>
-        <assets>
-            <icon>icon.png</icon>
-        </assets>
-    </extension>
-</addon>
-
-<addon id="plugin.video.blacklodge" name="Blacklodge" provider-name="bob" version="1.06.39g1">
-    <requires>
-        <import addon="resource.images.blacklodge.artwork" />
-        <import addon="script.module.requests" />
-        <import addon="script.module.six" />
-        <import addon="script.module.kodi-six" />
-        <import addon="script.module.simplejson" />
-        <import addon="script.module.blackscrapers" />
-        <import addon="script.module.resolveurl" />
-    </requires>
-    <extension library="blacklodge.py" point="xbmc.python.pluginsource">
-        <provides>video</provides>
-    </extension>
-    <extension library="service.py" point="xbmc.service" start="startup" />
-    <extension point="xbmc.addon.metadata">
-        <reuselanguageinvoker>false</reuselanguageinvoker>
-        <summary lang="en_GB">Blacklodge</summary>
-        <description lang="en_GB">Fetches official stream urls/ids from various streaming services, and sends them to their equivalent Kodi add-on for playback.[CR]NOTE: This add-on uses free and legal resources for it's purposes. User has to have installed and configured (with linked active account where required) the supported services' equivalent add-ons in order to achieve playback.</description>
-        <platform>all</platform>
-        <license>GNU GENERAL PUBLIC LICENSE. Version 3, 29 June 2007</license>
-        <forum />
-        <website />
-        <source />
-        <disclaimer lang="en_GB">This project uses the TMDb, JustWatch, Trakt, Fanart.tv APIs, but is not affiliated nor endorsed by any of their respective ogranisations.[CR]Please support these ogranisations however you can.</disclaimer>
-        <assets>
-            <icon>icon.png</icon>
-            <fanart>fanart.jpg</fanart>
-        </assets>
-        <news>
-- See Changelog on Tools menu
-        </news>
-    </extension>
-</addon>
-<addon id="resource.images.blacklodge.artwork" name="BlackLodge Artwork" version="1.1.1" provider-name="bleak-lodge">
-    <extension point="kodi.resource.images" compile="false" type="BlackLodge" />
-    <requires>
-        <import addon="kodi.resource" version="1.0.0"/>
-    </requires>
-    <extension point="xbmc.python.module" library="lib" />
-    <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">Themes for BlackLodge add-on</summary>
-        <description lang="en_GB">Provided separately to allow easier distribution and consume less bandwidth</description>
-        <platform>all</platform>
-        <assets>
-            <icon>icon.png</icon>
-            <fanart>fanart.jpg</fanart>
-        </assets>
-    </extension>
-</addon>
-<addon id="script.module.blackscrapers" name="Blackscrapers Module" version="1.00.41g3" provider-name="janedoe">
-    <requires>
-        <import addon="script.module.beautifulsoup4" />
-        <import addon="script.module.requests" />
-        <import addon="script.module.six" />
-        <import addon="script.module.kodi-six" />
-        <import addon="script.module.simplejson" />
-    </requires>
-    <extension point="xbmc.python.module" library="lib" />
-    <extension point="xbmc.python.pluginsource" library="lib/default.py">
-        <provides>executable</provides>
-    </extension>
-        <extension point="xbmc.addon.metadata">
-            <platform>all</platform>
-            <summary lang="en">Blackscrapers Module</summary>
-            <description>Blackscrapers</description>
-                <disclaimer lang="en">The author is not responsible for the use of this addon. The author is not responsible for the content found using this addon. The author does not host or own any content found within this addon.[CR]The author is in no way affiliated with Kodi, Team Kodi, or the XBMC Foundation.[CR]This is a Non-profit resource, organized solely for educational purposes which is protected under the Fair-Use doctrine of the Copyright Act, Specifically section 107, which does promote freedom of expression, by permitting the unlicensed use of copyright-protected works.</disclaimer>
-    <platform>all</platform>
-    <license>GNU GENERAL PUBLIC LICENSE. Version 3, 29 June 2007</license>
-    <assets>
-        <icon>icon.png</icon>
-        <fanart>fanart.jpg</fanart>
-    </assets>
-    <news></news>
-    </extension>
-</addon>
-
 <addon id="context.themoviedb.helper" version="2.0.0a" name="TMDbHelper - Additional Context Menu Items" provider-name="jurialmunkey">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
@@ -325,6 +196,168 @@ Random updates by lolage.
         <news>
 v1.0 - Initial Release
         </news>
+    </extension>
+</addon>
+
+<addon id="plugin.audio.mp3streams" name="MP3 Streams" version="2026.08.24" provider-name="Jon Bovi, [COLOR crimson]King Krimson[/COLOR]">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.future"/>
+        <import addon="script.module.mutagen"/>
+        <import addon="script.module.requests"/>
+        <import addon="script.module.beautifulsoup4"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>audio</provides>
+    </extension>
+    <extension point="xbmc.service" library="playerMP3.py" />
+    <extension point="xbmc.addon.metadata">
+        <summary>A Music Streaming Collection</summary>
+        <description>MP3 Streams for Kodi 19+</description>
+        <disclaimer lang="en">The author of this add-on does not host any content and has no affiliation with the content providers</disclaimer>
+        <language>en</language>
+        <platform>all</platform>
+        <license>GPL-3.0</license>
+        <forum>https://t.me/+X-lt1ZDii3I3YjA0</forum>
+        <website>https://redwizard.xyz/</website> 
+        <source>https://github.com/The-Red-Wizard/TheRedWizard</source>
+        <news>2026.08.24 - Year-less album-folder fallbacks check ID3 date when present, so a 1994 download is not used for a 2001 listing of the same title; untagged older files still play.
+2026.08.22 - Bundled menu, genre, and cached artist icons load on Android/Linux: local paths that start with / are no longer rewritten as musicmp3.ru URLs (thanks to adamsbuilds).
+2026.08.19 - Album download folders include the release year (Album (1979)) so same-artist, same-title albums no longer overwrite each other.
+See the changelog. Enjoy!</news>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+
+<addon id="plugin.video.blacklodge" name="Blacklodge" provider-name="bob" version="1.06.39g2">
+    <requires>
+        <import addon="resource.images.blacklodge.artwork" />
+        <import addon="script.module.requests" />
+        <import addon="script.module.six" />
+        <import addon="script.module.kodi-six" />
+        <import addon="script.module.simplejson" />
+        <import addon="script.module.blackscrapers" />
+        <import addon="script.module.resolveurl" />
+    </requires>
+    <extension library="blacklodge.py" point="xbmc.python.pluginsource">
+        <provides>video</provides>
+    </extension>
+    <extension library="service.py" point="xbmc.service" start="startup" />
+    <extension point="xbmc.addon.metadata">
+        <reuselanguageinvoker>false</reuselanguageinvoker>
+        <summary lang="en_GB">Blacklodge</summary>
+        <description lang="en_GB">Fetches official stream urls/ids from various streaming services, and sends them to their equivalent Kodi add-on for playback.[CR]NOTE: This add-on uses free and legal resources for it's purposes. User has to have installed and configured (with linked active account where required) the supported services' equivalent add-ons in order to achieve playback.</description>
+        <platform>all</platform>
+        <license>GNU GENERAL PUBLIC LICENSE. Version 3, 29 June 2007</license>
+        <forum />
+        <website />
+        <source />
+        <disclaimer lang="en_GB">This project uses the TMDb, JustWatch, Trakt, Fanart.tv APIs, but is not affiliated nor endorsed by any of their respective ogranisations.[CR]Please support these ogranisations however you can.</disclaimer>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+        <news>
+- See Changelog on Tools menu
+        </news>
+    </extension>
+</addon>
+<addon id="resource.images.blacklodge.artwork" name="BlackLodge Artwork" version="1.1.1" provider-name="bleak-lodge">
+    <extension point="kodi.resource.images" compile="false" type="BlackLodge" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.python.module" library="lib" />
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Themes for BlackLodge add-on</summary>
+        <description lang="en_GB">Provided separately to allow easier distribution and consume less bandwidth</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="script.module.blackscrapers" name=" " version="1.00.41g4" provider-name="janedoe">
+    <requires>
+        <import addon="script.module.beautifulsoup4" />
+        <import addon="script.module.requests" />
+        <import addon="script.module.six" />
+        <import addon="script.module.kodi-six" />
+        <import addon="script.module.simplejson" />
+    </requires>
+    <extension point="xbmc.python.module" library="lib" />
+    <extension point="xbmc.python.pluginsource" library="lib/default.py">
+        <provides>executable</provides>
+    </extension>
+        <extension point="xbmc.addon.metadata">
+            <platform>all</platform>
+            <summary lang="en">Blackscrapers Module</summary>
+            <description>Blackscrapers</description>
+                <disclaimer lang="en">The author is not responsible for the use of this addon. The author is not responsible for the content found using this addon. The author does not host or own any content found within this addon.[CR]The author is in no way affiliated with Kodi, Team Kodi, or the XBMC Foundation.[CR]This is a Non-profit resource, organized solely for educational purposes which is protected under the Fair-Use doctrine of the Copyright Act, Specifically section 107, which does promote freedom of expression, by permitting the unlicensed use of copyright-protected works.</disclaimer>
+    <platform>all</platform>
+    <license>GNU GENERAL PUBLIC LICENSE. Version 3, 29 June 2007</license>
+    <assets>
+        <icon>icon.png</icon>
+        <fanart>fanart.jpg</fanart>
+    </assets>
+    <news></news>
+    </extension>
+</addon>
+
+<addon id="plugin.video.watchnixtoons2" name="WatchNixtoons2" version="0.14.23" provider-name="WNT2">
+    <requires>
+        <import addon="script.module.requests"/>
+        <import addon="script.module.six"/>
+        <import addon="inputstream.adaptive"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">WatchNixtoons2</summary>
+        <description lang="en">
+Watch cartoons and anime from [COLOR orange][B]www.wcostream.tv[/B][/COLOR].
+
+Support the WatchCartoonOnline website with a PayPal donation to:
+[COLOR khaki][B]wcohelp@yandex.com[/B][/COLOR]
+
+Add-on originally by doko.
+Random updates by lolage.
+        </description>
+        <disclaimer lang="en">The authors of this addon do not host any of the content found or have any affiliation with the content providers. This add-on only scrapes web pages.</disclaimer>
+        <language>en</language>
+        <platform lang="en">all</platform>
+        <news>[COLOR orange][B]WatchNixtoons2[/B][/COLOR] - Cartoons &amp; Anime
+[B]0.14.23:[/B]
+- Fix Premium Detection
+
+[B]0.14.22:[/B]
+- Fix Search
+- Rework of Search Menu
+- Enable Thumbnails for Genre Results
+- Enable Thumbnails and Fanart for Movie Search
+- Update Thumbnail Hashes
+- Update User Agent
+
+[B]0.14.21:[/B]
+- Fix Latest Movies Section
+- Update Thumbnail Hashes
+
+[B]0.14.20:[/B]
+- Change to new thumbnail domain
+
+[B]0.14.19:[/B]
+- Remove m3u8 resolving
+- Change how delay on requests work to make feel more responsive
+- Update Thumbnail Hashes
+- Update User Agent</news>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
     </extension>
 </addon>
 
@@ -485,38 +518,11 @@ v1.0 - Initial Release
   </extension>
 </addon>
 
-<addon id="plugin.audio.mp3streams" name="MP3 Streams" version="2026.08.22" provider-name="Jon Bovi, [COLOR crimson]King Krimson[/COLOR]">
-    <requires>
-        <import addon="xbmc.python" version="3.0.0"/>
-        <import addon="script.module.future"/>
-        <import addon="script.module.mutagen"/>
-        <import addon="script.module.requests"/>
-        <import addon="script.module.beautifulsoup4"/>
-    </requires>
-    <extension point="xbmc.python.pluginsource" library="default.py">
-        <provides>audio</provides>
-    </extension>
-    <extension point="xbmc.service" library="playerMP3.py" />
-    <extension point="xbmc.addon.metadata">
-        <platform>all</platform>
-        <summary>A Music Streaming Collection</summary>
-        <description>MP3 Streams for Kodi 19+</description>
-        <news>2026.08.22 - Bundled menu, genre, and cached artist icons load on Android/Linux: local paths that start with / are no longer rewritten as musicmp3.ru URLs (thanks to adamsbuilds).
-2026.08.19 - Album download folders include the release year (Album (1979)) so same-artist, same-title albums no longer overwrite each other.
-2026.07.20 - Harden audio downloads: atomic .part handoff, validate status/size/magic bytes, skip failed album tracks.
-See the changelog. Enjoy!</news>
-        <assets>
-            <icon>icon.png</icon>
-            <fanart>fanart.jpg</fanart>
-        </assets>
-    </extension>
-</addon>
-
-<addon id="plugin.video.spotitube" name="You(T) Musicbox" version="3.0.9" provider-name="realvito (inspired by L0RE)">
+<addon id="plugin.video.spotitube" name="You(T) Musicbox" version="3.1.0" provider-name="realvito (inspired by L0RE)">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="script.module.requests" version="2.27.0"/>
-		<import addon="plugin.video.youtube" version="6.8.1+matrix.1"/>
+		<import addon="plugin.video.youtube" version="7.0.3+matrix.1"/>
 	</requires>
 	<extension point="xbmc.python.pluginsource" library="default.py">
 		<provides>video</provides>
@@ -541,11 +547,10 @@ See the changelog. Enjoy!</news>
 			<fanart>fanart.jpg</fanart>
 		</assets>
 		<news>
-[B][COLOR orangered]Version 3.0.9+matrix.1  (14.09.2025)[/COLOR][/B]
-- fixed: 'Apple Music' Auth-Token not found and subfolders cannot be opened (Error: APPLEMUSIC - COULD NOT FIND TOKEN)
-- fixed: Billboard-Videolists, artists are not displayed correctly
-- fixed: „Title Case“-Formatting for 'German umlauts' (ÄÖÜäöüß)
-- removed: Billboard archive sorted by year, now only last year is displayed (years no longer accessible)
+[B][COLOR orangered]Version 3.1.0+matrix.1  (11.10.2026)[/COLOR][/B]
+- fixed: once again 'Apple Music' Auth-Token not found and subfolders cannot be opened (Error: APPLEMUSIC - COULD NOT FIND TOKEN)
+- fixed: all Folder under 'Beatport' won't open (403 Client Error: Forbidden)
+- removed: Category = Shazam (The public categories of 'Apple Music' and 'Shazam' are no longer different, so simply select the 'Apple Music' Addon-category)
 		</news>
 	</extension>
 </addon>
